@@ -5,7 +5,7 @@ npm install @google/genai dotenv
 
 2️⃣ Create .env File (IMPORTANT)
 📁 Inside the same folder as your JS file
-GEMINI_API_KEY=AIzaSyABzDFIn_LBsVVL_ytG6k-NzKrgbvaW3OE
+GEMINI_API_KEY=Enter Your API
 
 3. setup express application:
             const express = require("express");
